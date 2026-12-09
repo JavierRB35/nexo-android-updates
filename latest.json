@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.jruiz.nexo",
-  "versionName": "3.8.0",
-  "versionCode": 192,
-  "apkUrl": "https://github.com/JavierRB35/nexo-android-updates/releases/download/v3.8.0/Nexo-v3.8.0-release.apk",
-  "apkSha256": "7100746d0218583aef5304542b1fb7ebe8b6c47b9e1336c2507551212e7aa97f",
-  "apkSize": 33004736,
-  "notes": "Inicio reúne tu día: lo siguiente, solapes, tareas vencidas y tomas con un toque. Las tareas vencidas ya no se cierran solas. El calendario recupera Semana (planificador por días) y Agenda. Inbox deja fuera promociones, envíos y chats: solo propone citas, tareas y vencimientos reales. Sin cambios en tus datos. Opcional.",
+  "versionName": "3.8.1",
+  "versionCode": 193,
+  "apkUrl": "https://github.com/JavierRB35/nexo-android-updates/releases/download/v3.8.1/Nexo-v3.8.1-release.apk",
+  "apkSha256": "9ad7acb3c0fc9cfa42141bf2dc8950a44f420124658ad760e3351dbbf1205f62",
+  "apkSize": 33004324,
+  "notes": "Avisos por defecto según la categoría (Mi salud: el día antes y 1 h antes), editables en Ajustes. Resumen a las 8:00 solo si hay eventos. Medicación: «No se puede omitir» y unidades restantes con aviso de reposición. Aparcamiento pasa a Lugares. Se retira la IA externa: todo se interpreta en el móvil. Opcional.",
   "critical": false,
   "criticalReason": ""
 }
