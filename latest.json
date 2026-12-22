@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.jruiz.nexo",
-  "versionName": "3.8.2",
-  "versionCode": 194,
-  "apkUrl": "https://github.com/JavierRB35/nexo-android-updates/releases/download/v3.8.2/Nexo-v3.8.2-release.apk",
-  "apkSha256": "5a4746da9173794642e67ba23ba79320783ce0cc1590b1f0b88e00a83142708e",
-  "apkSize": 33004340,
-  "notes": "Nexo más fluido y con menos gasto de batería: abre y vuelve al primer plano sin tirones, deja de reescribir todos los eventos en cada apertura y revisa SMS y Calendario en segundo plano cada hora en lugar de cada 15 minutos (lo nuevo se sigue detectando al momento). Opcional.",
+  "versionName": "3.8.3",
+  "versionCode": 195,
+  "apkUrl": "https://github.com/JavierRB35/nexo-android-updates/releases/download/v3.8.3/Nexo-v3.8.3-release.apk",
+  "apkSha256": "cb6fdab91948b64932aaef36b8800dcd5d2aa476563fd3fe208a84f521fc3f8e",
+  "apkSize": 33009960,
+  "notes": "Nuevo diseño de Inicio, Calendario, Herramientas y los paneles de Nexo. El modo Noche elimina fondos blancos en formularios, tarjetas y diálogos, y ajusta el contraste para facilitar la lectura. Actualización opcional.",
   "critical": false,
   "criticalReason": ""
 }
