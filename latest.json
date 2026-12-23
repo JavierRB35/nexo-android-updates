@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.jruiz.nexo",
-  "versionName": "3.8.4",
-  "versionCode": 196,
-  "apkUrl": "https://github.com/JavierRB35/nexo-android-updates/releases/download/v3.8.4/Nexo-v3.8.4-release.apk",
-  "apkSha256": "faad811c98d48a9755590cd48c8ca7e85d49d0d09392b1baeb5c6a1d13e84e3c",
-  "apkSize": 33011568,
-  "notes": "Nexo recuerda el tema elegido al volver a abrir la app. El modo Noche mejora el contraste en formularios y ajustes. Las cabeceras de los editores tienen más espacio y el logo está centrado en el icono de inicio. Actualización opcional.",
+  "versionName": "3.9.0",
+  "versionCode": 197,
+  "apkUrl": "https://github.com/JavierRB35/nexo-android-updates/releases/download/v3.9.0/Nexo-v3.9.0-release.apk",
+  "apkSha256": "896c63b7d4c5fdaa54b0b1d79aa7fb20b62cfadcf23e9c30171ffb1e07512b84",
+  "apkSize": 33024563,
+  "notes": "Notas con índice de títulos, buscador, etiquetas y notas fijadas. Inicio muestra primero lo pendiente. Nuevo panel para añadir citas, tareas y notas con una sola frase, también desde Calendario y Agenda. Ajustes se abre contraído y los días del calendario se ven redondos. Actualización opcional.",
   "critical": false,
   "criticalReason": ""
 }
