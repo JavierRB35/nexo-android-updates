@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "packageName": "com.jruiz.nexo",
-  "versionName": "3.9.0",
-  "versionCode": 197,
-  "apkUrl": "https://github.com/JavierRB35/nexo-android-updates/releases/download/v3.9.0/Nexo-v3.9.0-release.apk",
-  "apkSha256": "896c63b7d4c5fdaa54b0b1d79aa7fb20b62cfadcf23e9c30171ffb1e07512b84",
-  "apkSize": 33024563,
-  "notes": "Notas con índice de títulos, buscador, etiquetas y notas fijadas. Inicio muestra primero lo pendiente. Nuevo panel para añadir citas, tareas y notas con una sola frase, también desde Calendario y Agenda. Ajustes se abre contraído y los días del calendario se ven redondos. Actualización opcional.",
+  "versionName": "3.10.0",
+  "versionCode": 198,
+  "apkUrl": "https://github.com/JavierRB35/nexo-android-updates/releases/download/v3.10.0/Nexo-v3.10.0-release.apk",
+  "apkSha256": "22db46d0e933c1bae4da23e371af57e46fbd0018476942466dff6c4f54998fbd",
+  "apkSize": 33025003,
+  "notes": "Copias de seguridad automáticas: Nexo guarda una copia en el teléfono tras cada cambio y actualiza después tu archivo de Google Drive, también cuando vuelve la conexión. Siempre sobrescribe el mismo archivo, sin acumular copias. Actualización opcional.",
   "critical": false,
   "criticalReason": ""
 }
